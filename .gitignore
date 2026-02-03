@@ -1,0 +1,26 @@
+__pycache__
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv
+env/
+.env
+
+# Type checking
+.mypy_cache/
+
+# ignore images and processed images
+images/*
+processed_images*/*
+
+# AI docs
+docs
+*.task
+ignored.csv
